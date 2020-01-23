@@ -2,13 +2,22 @@
 
 CFPDF: Custom Funding Probability Distribution Function
 
+
+# Roadmap tooling
+
+ - [ ] CI for Code Beautifier/Style Checker
+ - [ ] Documentation Website Generator
+ - [ ] CI for unit tests
+ - [ ] Pep8 checker
+
 # Roadmap alpha
 
  - [ ] unified data structure for all source & project types
- - [ ] core metrics for the CFPDF. (number of commits, number of closed
-     issues, estimated working time, etc)
+ - [ ] core metrics for the CFPDF. (number of commits, number of
+     closed issues, estimated working time, etc)
  - [ ] CFPDF gathering and integration
  - [ ] internal test with real money
+ - [ ] code documentation
 
 # Roadmap beta
  - [ ] contributor guide
@@ -25,3 +34,5 @@ CFPDF: Custom Funding Probability Distribution Function
  - [ ] CFPD process isolation (security)
  - [ ] security auditing
  - [ ] code coverage testing.
+ - [ ] github marketplace publication
+ - [ ] detailed examples and user documentation
