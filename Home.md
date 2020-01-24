@@ -19,6 +19,7 @@ CFPDF: Custom Funding Probability Distribution Function
  - [ ] internal test with real money
  - [ ] code documentation
 
+
 # Roadmap beta
  - [ ] contributor guide
  - [ ] acquire beta tester (humans)
@@ -29,6 +30,7 @@ CFPDF: Custom Funding Probability Distribution Function
  - [ ] automatic payment history publication
  - [ ] implement debug/simulation runs
  - [ ] visualization for (debug/simulation) runs
+ - [ ] scan for opencelery.yml in dependency repo 
 
 # Roadmap Release
  - [ ] CFPD process isolation (security)
