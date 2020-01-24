@@ -12,6 +12,7 @@ CFPDF: Custom Funding Probability Distribution Function
 
 # Roadmap alpha
 
+ - [ ] Switch to new api
  - [ ] unified data structure for all source & project types
  - [ ] core metrics for the CFPDF. (number of commits, number of
      closed issues, estimated working time, etc)
