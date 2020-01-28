@@ -22,7 +22,7 @@ CFPDF: Custom Funding Probability Distribution Function
      - User Infos
  - [ ] Example project in Github as integration template and how to documentation
  - [ ] OpenCelery Gitlab CI
- - [ ] Gitlab Project API for dependencies Scanning
+ - [A] Gitlab Project API for dependencies Scanning
  - [ ] Automatic Note Creation: Thanks for creating x. We are using your software in our product y.
  - [ ] Integrate Tooling and Runtime Environment List 
  - [ ] Switch to new api for deps
