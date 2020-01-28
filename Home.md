@@ -12,9 +12,9 @@ CFPDF: Custom Funding Probability Distribution Function
 
 # Roadmap alpha
 
- - [ ] ETH als defauflt verwenden
- - [ ] Create Drawing of Deps Tree for better Visualization
- - [ ] Example Project as Integration Template and How To Documentation
+ - [ ] ETH als default verwenden
+ - [ ] Create Drawing of Deps Tree for better visualization
+ - [ ] Example project as integration template and how to documentation
  - [ ] Gitlab Integration
  - [ ] Automatic Note Creation: Thanks for creating x. We are using your software in our product y.
  - [ ] Integrate Tooling and Runtime Environment List 
