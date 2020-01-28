@@ -12,16 +12,20 @@ CFPDF: Custom Funding Probability Distribution Function
 
 # Roadmap alpha
 
- - [ ] ETH as default verwenden
+ - [ ] **Fair Variable Distribution with high plugin support** core metrics for the CFPDF. (number of commits, number of closed issues, estimated working time, etc)
+ - [ ] Ethereum as default verwenden
  - [ ] Create Drawing of Deps Tree for better visualization
- - [ ] Example project as integration template and how to documentation
+     - Major Project
+     - Submodules / Subtree
+     - Dependencies Package Manager (PIP,npm,...)
+     - Weights
+     - User Infos
+ - [ ] Example project in Github as integration template and how to documentation
  - [ ] Gitlab Integration
  - [ ] Automatic Note Creation: Thanks for creating x. We are using your software in our product y.
  - [ ] Integrate Tooling and Runtime Environment List 
- - [ ] Switch to new api
+ - [ ] Switch to new api for deps
  - [ ] unified data structure for all source & project types
- - [ ] core metrics for the CFPDF. (number of commits, number of
-     closed issues, estimated working time, etc)
  - [ ] CFPDF gathering and integration
  - [ ] internal test with real money
  - [ ] code documentation
