@@ -9,6 +9,7 @@ CFPDF: Custom Funding Probability Distribution Function
  - [ ] Documentation Website Generator
  - [ ] CI for unit tests
  - [ ] Pep8 checker
+ - [ ] Logging as default with CI artefact
 
 # Roadmap alpha
 
