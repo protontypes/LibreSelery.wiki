@@ -32,6 +32,7 @@ CFPDF: Custom Funding Probability Distribution Function
 
 
 # Roadmap beta
+ - [ ] Wiki Integration as metric
  - [ ] contributor guide
  - [ ] acquire beta tester (humans)
  - [ ] contributor license agreement (Github formal thing)
