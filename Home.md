@@ -13,6 +13,7 @@ CFPDF: Custom Funding Probability Distribution Function
 
 # Roadmap alpha
 
+ - [ ] Remove Coinbase Must Have to allow try out usage in simulation
  - [AT] design_rules new version ---> What would a next tool?
  - [AT] **Fair Variable Distribution with high plugin support** core metrics for the CFPDF. (number of commits, number of closed issues, estimated working time, etc)
  - [T] Ethereum as default verwenden
