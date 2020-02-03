@@ -13,6 +13,7 @@ CFPDF: Custom Funding Probability Distribution Function
 
 # Roadmap alpha
 
+ - [ ] Fail with URL in coinbase note
  - [ ] Plot OpenCelery Commit Hash
  - [ ] Clone Paths into docker
  - [x] Try out fusion config data into opencelery.yml github action file
