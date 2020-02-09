@@ -1,8 +1,3 @@
-
-
-CFPDF: Custom Funding Probability Distribution Function
-
-
 # Roadmap tooling
 
  - [ ] CI for Code Beautifier/Style Checker
@@ -12,13 +7,12 @@ CFPDF: Custom Funding Probability Distribution Function
  - [ ] Logging as default with CI artefact
 
 # Roadmap alpha
-
  - [ ] Fail with URL in coinbase note
  - [ ] Plot OpenCelery Commit Hash
  - [ ] Clone Paths into docker
  - [x] Try out fusion config data into opencelery.yml github action file
  - [x] Remove Coinbase Must Have to allow try out usage in simulation
- - [AT] design_rules new version ---> What would a next tool?
+ - [AT] design_rules new version ---> What would a next tool do?
  - [AT] **Fair Variable Distribution with high plugin support** core metrics for the CFPDF. (number of commits, number of closed issues, estimated working time, etc)
  - [T] Ethereum as default verwenden
  - [A] Create Drawing of Deps Tree for better visualization
@@ -53,6 +47,7 @@ CFPDF: Custom Funding Probability Distribution Function
  - [ ] scan for opencelery.yml in dependency repo 
 
 # Roadmap Release
+ - [ ] fix euro input
  - [ ] CFPD process isolation (security)
  - [ ] security auditing
  - [ ] code coverage testing.
