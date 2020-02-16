@@ -1,4 +1,3 @@
-# Knowledge Links
 > Related Resources, Software and Information around the Protontypes Community
 
 
