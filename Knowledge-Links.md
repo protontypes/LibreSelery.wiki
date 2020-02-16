@@ -22,6 +22,8 @@
 * [Coinbase Pricing & Fees Disclosures](https://support.coinbase.com/customer/portal/articles/2109597)
 
 ## Related Tooling and APIs
+*[selfstarter]
+(https://github.com/apigy/selfstarter)
 * [donate](https://github.com/jollheef/donate) - Cryptocurrency donation daemon.
 * [openzeppelin](https://openzeppelin.com/) - OpenZeppelin Contracts helps you minimize risk by using battle-tested libraries of smart contracts for Ethereum and other blockchains. It includes the most used implementations of ERC standards.
 * [Access sponsorship information from Github](https://github.community/t5/GitHub-API-Development-and/API-for-sponsorship/td-p/36117)
