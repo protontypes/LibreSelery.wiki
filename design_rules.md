@@ -5,4 +5,3 @@
  * Code is Liability.
  * Unit tests as soon as the architecture is stable.
  * Integration tests are the only real tests.
- * Names are important
