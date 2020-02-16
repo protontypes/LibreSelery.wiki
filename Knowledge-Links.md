@@ -2,8 +2,7 @@
 
 
 ## Open Source Funding Article and Reviews
-* 
-(monetizeyourcode.com) [https://monetizeyourcode.com/]
+* (monetizeyourcode.com) [https://monetizeyourcode.com/]
 * [Lohnabrechnung in Cybercash: 1.900 Euro netto und 0,0044 Bitcoin](https://www.derstandard.de/story/2000072953630/lohnabrechnung-in-cybercash-1900-euro-netto-und-0-0044-bitcoin)
 * [Accepting financial contributions in Bitcoin](https://github.com/opencollective/opencollective/issues/2522#issuecomment-578542538)
 * [Donations and open source projects with multiple contributors](https://opensource.stackexchange.com/questions/1600/donations-and-open-source-projects-with-multiple-contributors)
