@@ -1,4 +1,4 @@
-# Coinbase API Settings for a transparent payment 
+# Transparent Coinbase API Settings
 wallet:accounts:read       
 wallet:addresses:read        
 wallet:buys:create       
