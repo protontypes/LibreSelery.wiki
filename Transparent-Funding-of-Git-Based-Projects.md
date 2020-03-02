@@ -45,3 +45,4 @@
  into obtaining such a license.
 
  * Abuse of collected user data.
+[testing](./NFL_Rankings.ipynb)
