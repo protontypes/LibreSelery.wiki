@@ -91,7 +91,7 @@ https://fsfe.org/news/2019/news-20191125-01.en.htm
 * [Open Source Software Funding Platforms Registry](https://docs.google.com/spreadsheets/d/1w9hi4pOlKfUmjnq5FtETqIOef-h8e7XdodNA-5rgN8Y/htmlview)
 * [awesome-oss-funding](https://github.com/sustainers/awesome-oss-funding) - A curated list of awesome resources for funding open source projects and authors.
 * [free-for-dev](https://github.com/ripienaar/free-for-dev) - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev 
-
+* [open-funding](https://github.com/ralphtheninja/open-funding) - A guide for researching ways of funding open source projects.
 
 ## Security
  * https://wiki.python.org/moin/SandboxedPython
