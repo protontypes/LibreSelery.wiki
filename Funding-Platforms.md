@@ -1,4 +1,5 @@
-- [ ] https://unicefinnovationfund.org/         
+- [ ] https://unicefinnovationfund.org/      
+- [ ] https://www.opentech.fund/funds/community-prototype-fund/   
 - [x] https://apply.opentech.fund/internet-freedom-fund/         
 - [x] https://prototypefund.de/            
 - [x] https://www.mozilla.org/en-US/moss/         
