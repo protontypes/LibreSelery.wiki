@@ -1,0 +1,9 @@
+OpenSelery is a decentralized framework for a free and transparent salary distribution in free software. It defines a funding distribution to generate a transparent and adaptable cash flow to your digital project and all its contributors, including your dependencies.
+
+One of the major problems of funding and donating of digital projects is nontransparent cash flow. Multiple companies world wide make a business out of the distribution of cash into digital projects. Here some examples:
+
+https://docs.google.com/spreadsheets/d/1w9hi4pOlKfUmjnq5FtETqIOef-h8e7XdodNA-5rgN8Y/htmlview#
+
+To overcome this problem we created a fully transparent, low fee, decentralized cash distribution software for digital projects. Integrated into continuous integration we created a free software for the distribution for funding directly to the people contributing to the projects. We automated multiple APIs like coinbase, Github, paypal and libraries.io to gather information about the contributor. Based on a customized distribution metric the funding is spread to contributors.   
+
+The concept of OpenSelery can be extended to multiple git platforms, dependencies trackers and payment methods. It is currently integrated into the continuous integration of pipeline but a Gitlab integration is currently under construction. By the automation of  OpenSelery the salary for digital projects is done with every release done. This concept can also extended to websites deployed with dontinuous deployment methods. 
