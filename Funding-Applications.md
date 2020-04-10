@@ -4,6 +4,8 @@ One of the major problems of funding and donating of digital projects is nontran
 
 https://docs.google.com/spreadsheets/d/1w9hi4pOlKfUmjnq5FtETqIOef-h8e7XdodNA-5rgN8Y/htmlview#
 
-To overcome this problem we created a fully transparent, low fee, decentralized cash distribution software for digital projects. Integrated into continuous integration we created a free software for the distribution for funding directly to the people contributing to the projects. We automated multiple APIs like coinbase, Github, paypal and libraries.io to gather information about the contributor. Based on a customized distribution metric the funding is spread to contributors.   
+To overcome this problem we created a fully transparent, low fee, decentralized cash distribution software for digital projects. Integrated into continuous integration we created a free software for the distribution for funding directly to the people contributing to the projects. We automated multiple APIs like coinbase, Github, Paypal and libraries.io to gather information about the contributor. Based on a customized distribution metric the funding is spread to contributors.
 
-The concept of OpenSelery can be extended to multiple git platforms, dependencies trackers and payment methods. It is currently integrated into the continuous integration of pipeline but a Gitlab integration is currently under construction. By the automation of  OpenSelery the salary for digital projects is done with every release done. This concept can also extended to websites deployed with dontinuous deployment methods. 
+The concept of OpenSelery can be extended to multiple git platforms, dependencies trackers and payment methods. It is currently integrated into the continuous integration pipeline of Github but a Gitlab integration is currently under construction. By the automation of OpenSelery the salary for digital projects is done with every release done. This concept can also extended to websites deployed with continuous deployment methods.
+
+https://github.com/protontypes/seleryexample
