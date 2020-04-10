@@ -9,3 +9,13 @@ To overcome this problem we created a fully transparent, low fee, decentralized 
 The concept of OpenSelery can be extended to multiple git platforms, dependencies trackers and payment methods. It is currently integrated into the continuous integration pipeline of Github but a Gitlab integration is currently under construction. By the automation of OpenSelery the salary for digital projects is done with every release done. This concept can also extended to websites deployed with continuous deployment methods.
 
 https://github.com/protontypes/seleryexample
+
+What are hoped for goals or longer term effects of the project?
+We want to know how you think the world could be, what larger purpose this project is a part of, and/or the bigger target you are aiming for? (max 800-1000 words)
+
+* A world with transparent cash flow where funding arrives at the people that are actuality working at the projects.
+* A world where performance measurements is done fully transparent and not in secret.
+* A world in which every organisation makes it fully transparent how salary is created.
+* A world where every worker can participate on the software that distributes salary. 
+* A world where no middleman gathers fees for money distributions
+* A world where funding for open source software is not getting locked in platform like Github.
