@@ -19,6 +19,7 @@
 * [How we need to remake the internet | Jaron Lanier](https://www.youtube.com/watch?v=qQ-PUXPVlos)
 * [Open Source Guide](https://opensource.guide/)(Learn how to launch and grow your open source project.)
 * [Coinbase Pricing & Fees Disclosures](https://support.coinbase.com/customer/portal/articles/2109597)
+* [4 Freedoms and OSD are outdated and no longer relevant in 2020](https://fosdem.org/2020/schedule/event/debate_fsd_osd_irrelevant/)
 
 ## Related Tooling and APIs
 * [selfstarter](https://github.com/apigy/selfstarter)
