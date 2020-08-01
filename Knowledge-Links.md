@@ -22,6 +22,7 @@
 * [4 Freedoms and OSD are outdated and no longer relevant in 2020](https://fosdem.org/2020/schedule/event/debate_fsd_osd_irrelevant/)
 
 ## Related Tooling and APIs
+* [flossbank](https://flossbank.com/) - Flossbank provides a free and frictionless way to give back to Open Source maintainers, especially those who don’t have time for self-promotion
 * [selfstarter](https://github.com/apigy/selfstarter)
 * [donate](https://github.com/jollheef/donate) - Cryptocurrency donation daemon.
 * [openzeppelin](https://openzeppelin.com/) - OpenZeppelin Contracts helps you minimize risk by using battle-tested libraries of smart contracts for Ethereum and other blockchains. It includes the most used implementations of ERC standards.
