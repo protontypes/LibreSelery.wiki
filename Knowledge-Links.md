@@ -2,6 +2,7 @@
 
 
 ## Open Source Funding Article and Reviews
+* [open-source-funding](https://plausible.io/blog/open-source-funding) - How to pay your rent with your open source project
 * [Lohnabrechnung in Cybercash: 1.900 Euro netto und 0,0044 Bitcoin](https://www.derstandard.de/story/2000072953630/lohnabrechnung-in-cybercash-1900-euro-netto-und-0-0044-bitcoin)
 * [Accepting financial contributions in Bitcoin](https://github.com/opencollective/opencollective/issues/2522#issuecomment-578542538)
 * [Donations and open source projects with multiple contributors](https://opensource.stackexchange.com/questions/1600/donations-and-open-source-projects-with-multiple-contributors)
@@ -88,7 +89,7 @@ https://fsfe.org/news/2019/news-20191125-01.en.htm
 * [xscode](https://xscode.com/) - empowering developers on both sides of the equation
 
 ## Related Knowledge Bases
-* [monetizeyourcode.com](http//monetizeyourcode.com/)
+* [monetizeyourcode.com](https://monetizeyourcode.com/)
 * [lemonade-stand](https://github.com/nayafia/lemonade-stand) - A handy guide to financial support for open source
 * [Open Source Software Funding Platforms Registry](https://docs.google.com/spreadsheets/d/1w9hi4pOlKfUmjnq5FtETqIOef-h8e7XdodNA-5rgN8Y/htmlview)
 * [awesome-oss-funding](https://github.com/sustainers/awesome-oss-funding) - A curated list of awesome resources for funding open source projects and authors.
