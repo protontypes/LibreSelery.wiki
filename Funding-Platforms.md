@@ -1,8 +1,0 @@
-- [ ] https://unicefinnovationfund.org/   
-- [ ] https://ec.europa.eu/research/participants/docs/h2020-funding-guide/grants/applying-for-funding/find-a-call_en.htm   
-- [ ] https://www.opentech.fund/funds/community-prototype-fund/   
-- [ ] https://sloan.org/grants/apply#tab-the-grant-application-process
-- [x] https://apply.opentech.fund/internet-freedom-fund/         
-- [x] https://prototypefund.de/            
-- [x] https://www.mozilla.org/en-US/moss/         
-- [x] https://codefresh.io/open-source-fund/       
