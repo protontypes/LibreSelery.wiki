@@ -7,6 +7,6 @@ Here you will find background information on OpenSelery:
 * [What Could Go Wrong in OpenSelery?](../wiki/Transparent-Funding-of-Git-Based-Projects)
 
 ## Funding 
-* [Coinbase Token API Permission for OpenSelery](../wiki/Coinbase-Token-API-Permission-for-OpenSelery)
-* [Transaction-History of OpenSelery](../wiki/Transaction-History) 
-* [Donate](../openselery/donation)
+* [Coinbase Token API Permission for OpenSelery](Coinbase-Token-API-Permission-for-OpenSelery)
+* [Transaction-History of OpenSelery](Transaction-History) 
+* [Donate](openselery/donation)
