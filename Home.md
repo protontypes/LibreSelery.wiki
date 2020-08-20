@@ -9,4 +9,4 @@ Here you will find background information on OpenSelery:
 ## Funding 
 * [Coinbase Token API Permission for OpenSelery](../wiki/Coinbase-Token-API-Permission-for-OpenSelery)
 * [Transaction-History of OpenSelery](../wiki/Transaction-History) 
-* [Donate](../wiki/Donate)
+* [Donate](../openselery/donation)
