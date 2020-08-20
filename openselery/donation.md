@@ -1,1 +1,0 @@
-"<p align=\"center\"><b>Donate to this address recharge the OpenSelery wallet of OpenSelery:</b><br><b></b><br><b>BTC address:</b><br><b>\"+self.config.bitcoin_address+\"</b><br><img src=\"../openselery/wallet_qrcode.png\"></p>"
