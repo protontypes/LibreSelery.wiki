@@ -1,5 +1,3 @@
-# Coinbase Token API permission for OpenSelery 
-
 | Permission | Description | 
 |---|---|
 | wallet:accounts:read  | List user’s accounts and their balances |
