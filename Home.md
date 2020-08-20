@@ -6,4 +6,4 @@ Here you will find background information on OpenSelery:
 * [Design Guideline](../Design-Guideline)
 * [Transaction-History of OpenSelery](../Transaction-History) 
 * [What Could Go Wrong in OpenSelery?](../Transparent-Funding-of-Git-Based-Projects)
-* [Donate](../Donate)
+* [Donate](../wiki/Donate)
