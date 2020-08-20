@@ -1,4 +1,4 @@
-# API permission needed for OpenSelery fully operating.
+# API permission needed for OpenSelery 
      
 wallet:accounts:read               
 wallet:addresses:read          
