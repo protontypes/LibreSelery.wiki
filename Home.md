@@ -1,12 +1,9 @@
 ## The OpenSelery Wiki
 
-Here you will find background information on OpenSelery:
-
-## Design and Ideas behind the Project
-* [Design Guideline](../wiki/Design-Guideline)
-* [What Could Go Wrong in OpenSelery?](../wiki/Transparent-Funding-of-Git-Based-Projects)
-
-## Funding 
+Find more background information on OpenSelery:
+* [Frequently Asked Questions](Frequently Asked Questions)
+* [Design Guideline](Design-Guideline)
+* [What Could Go Wrong in OpenSelery?](Transparent-Funding-of-Git-Based-Projects)
 * [Coinbase Token API Permission for OpenSelery](Coinbase-Token-API-Permission-for-OpenSelery)
 * [Transaction-History of OpenSelery](Transaction-History) 
 * [Donate](donation.md)
