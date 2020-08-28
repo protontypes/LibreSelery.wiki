@@ -23,7 +23,7 @@
 * [4 Freedoms and OSD are outdated and no longer relevant in 2020](https://fosdem.org/2020/schedule/event/debate_fsd_osd_irrelevant/)
 
 
-## Related Tooling and APIs
+## Related Tooling
 * [flossbank](https://flossbank.com/) - Flossbank provides a free and frictionless way to give back to Open Source maintainers, especially those who don’t have time for self-promotion
 * [selfstarter](https://github.com/apigy/selfstarter)
 * [donate](https://github.com/jollheef/donate) - Cryptocurrency donation daemon.
@@ -43,6 +43,7 @@ https://fsfe.org/news/2019/news-20191125-01.en.htm
 * [GitHub Terms of Service](https://help.github.com/en/github/site-policy/github-terms-of-service#h-api-terms) 
 * [Coinbase User Agreement](https://www.coinbase.com/legal/user_agreement)
 * [Coinbase Developer Agreement](https://developers.coinbase.com/docs/wallet/terms/2)
+* [Top 10 Best Crypto Exchange API: Binance, Poloniex and Bittrex](https://blog.api.rakuten.net/top-10-best-crypto-exchange-apis/#:~:text=Binance%20API%20allows%20exchange%20users,platform%20using%20third%2Dparty%20applications.&text=Coinbase%20API%20allows%20developers%20and,into%20your%20business%20or%20application.)
 
 ### Git
 * [PyGithub](https://github.com/PyGithub/PyGithub) - Typed interactions with the GitHub API v3
