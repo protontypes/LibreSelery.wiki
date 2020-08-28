@@ -7,4 +7,4 @@ Find more background information on OpenSelery:
 * [Coinbase Token API Permission for OpenSelery](Coinbase-Token-API-Permission-for-OpenSelery)
 * [Transaction History of OpenSelery](Transaction-History) 
 * [Knowledge Links](Knowledge-Links)
-* [Donation](Donation.md)
+* [Donation](Donation)
