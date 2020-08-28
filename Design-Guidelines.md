@@ -1,5 +1,5 @@
  * Readability over modularity
- * Traceability and transparency over abstraction (inline everything)
+ * Traceability and transparency over-abstraction (inline everything)
  * Simplicity over everything
  * Code is liability
  * Unit tests as soon as the architecture is stable
@@ -7,3 +7,4 @@
  * Reproducibility by portability 
  * Adaption to community needs over commercial interests
  * Reasoning over opinion
+
