@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="188.00677mm"
+   height="58.013912mm"
+   viewBox="0 0 188.00677 58.013912"
+   version="1.1"
+   id="svg8"
+   inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)"
+   sodipodi:docname="roadmap.svg">
+  <defs
+     id="defs2">
+    <marker
+       inkscape:stockid="DiamondL"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="DiamondL"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path896"
+         d="M 0,-7.0710768 -7.0710894,0 0,7.0710589 7.0710462,0 Z"
+         style="fill:#3b52ff;fill-opacity:1;fill-rule:evenodd;stroke:#3b52ff;stroke-width:1.00000003pt;stroke-opacity:1"
+         transform="scale(0.8)"
+         inkscape:connector-curvature="0" />
+    </marker>
+    <marker
+       inkscape:stockid="Arrow2Lend"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="Arrow2Lend"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         id="path838"
+         style="fill:#3b52ff;fill-opacity:1;fill-rule:evenodd;stroke:#3b52ff;stroke-width:0.625;stroke-linejoin:round;stroke-opacity:1"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         transform="matrix(-1.1,0,0,-1.1,-1.1,0)"
+         inkscape:connector-curvature="0" />
+    </marker>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="1.4"
+     inkscape:cx="315.35227"
+     inkscape:cy="106.3351"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     inkscape:window-width="1920"
+     inkscape:window-height="1136"
+     inkscape:window-x="0"
+     inkscape:window-y="27"
+     inkscape:window-maximized="1"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0" />
+  <metadata
+     id="metadata5">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-8.3289843,-12.529316)">
+    <path
+       style="fill:none;stroke:#3b52ff;stroke-width:0.565;stroke-linecap:round;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#DiamondL);marker-end:url(#Arrow2Lend)"
+       d="m 16.986492,39.220237 c 178.404758,0 178.404758,0 178.404758,0"
+       id="path10"
+       inkscape:connector-curvature="0" />
+    <flowRoot
+       xml:space="preserve"
+       id="flowRoot1317"
+       style="font-style:normal;font-weight:normal;font-size:40px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none"><flowRegion
+         id="flowRegion1319"><rect
+           id="rect1321"
+           width="103.57143"
+           height="81.428574"
+           x="133.57143"
+           y="173.94826" /></flowRegion><flowPara
+         id="flowPara1323" /></flowRoot>    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="24.25876"
+       y="58.272789"
+       id="text1327"><tspan
+         sodipodi:role="line"
+         x="24.25876"
+         y="58.272789"
+         style="font-size:4.23333311px;line-height:1;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1337">Monthly Payout</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:0.40000001;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="46.303886"
+       y="18.997023"
+       id="text1327-3"><tspan
+         sodipodi:role="line"
+         x="46.976715"
+         y="18.997023"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1359">Service <tspan
+   style="line-height:0.40000001"
+   id="tspan1371">and</tspan> Pull </tspan><tspan
+         sodipodi:role="line"
+         x="46.303886"
+         y="23.609867"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1369">Request Weights</tspan><tspan
+         sodipodi:role="line"
+         x="46.303886"
+         y="28.222713"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1365" /></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:0.40000001;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="71.319229"
+       y="55.824127"
+       id="text1327-3-7"><tspan
+         sodipodi:role="line"
+         x="71.992058"
+         y="55.824127"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1407">Autonomous </tspan><tspan
+         sodipodi:role="line"
+         x="71.992058"
+         y="60.436974"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1415">Payout </tspan><tspan
+         sodipodi:role="line"
+         x="71.992058"
+         y="65.04982"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1590">Adjustment based on </tspan><tspan
+         sodipodi:role="line"
+         x="71.319229"
+         y="69.662659"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1594">Incoming Donations</tspan><tspan
+         sodipodi:role="line"
+         x="71.319229"
+         y="74.275505"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1413" /></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:0.40000001;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="118.24017"
+       y="57.439709"
+       id="text1327-3-7-2"><tspan
+         sodipodi:role="line"
+         x="118.24017"
+         y="57.439709"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1461">Support for</tspan><tspan
+         sodipodi:role="line"
+         x="118.913"
+         y="62.052555"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1465">Multiple </tspan><tspan
+         sodipodi:role="line"
+         x="118.24017"
+         y="66.665398"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1457">Cryptocurrencies</tspan><tspan
+         sodipodi:role="line"
+         x="118.24017"
+         y="71.278244"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1459" /></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:0.40000001;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="91.44606"
+       y="15.96698"
+       id="text1327-3-7-2-0"><tspan
+         sodipodi:role="line"
+         x="92.118889"
+         y="15.96698"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1459-0">Generation of </tspan><tspan
+         sodipodi:role="line"
+         x="91.44606"
+         y="20.579824"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1503">&quot;Thank You&quot;</tspan><tspan
+         sodipodi:role="line"
+         x="91.44606"
+         y="25.192671"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1505">Investors List</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:0.40000001;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="137.40738"
+       y="15.745657"
+       id="text1327-3-7-2-0-6"><tspan
+         sodipodi:role="line"
+         x="137.40738"
+         y="15.745657"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1567">Cross Git and</tspan><tspan
+         sodipodi:role="line"
+         x="138.0802"
+         y="20.358501"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1598">CI Platform </tspan><tspan
+         sodipodi:role="line"
+         x="137.40738"
+         y="24.971348"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1540">Support</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:0.40000001;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332"
+       x="165.08672"
+       y="56.911312"
+       id="text1327-3-7-2-0-6-8"><tspan
+         sodipodi:role="line"
+         x="165.08672"
+         y="56.911312"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1540-9">Cross Crypto Market</tspan><tspan
+         sodipodi:role="line"
+         x="165.08672"
+         y="61.524158"
+         style="font-size:4.23333311px;line-height:0.40000001;text-align:center;text-anchor:middle;stroke-width:0.26458332"
+         id="tspan1565">Support</tspan></text>
+    <path
+       style="fill:none;stroke:#3b52ff;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79499996, 0.26499999;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 45.876449,28.164432 v 8.693453"
+       id="path1596"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#3b52ff;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79499997, 0.26499999;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 24.415857,42.055058 v 8.693453"
+       id="path1596-0"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#3b52ff;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79499998, 0.26499999;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 71.335766,42.055055 v 8.693459"
+       id="path1596-2-2"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#3b52ff;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79499999, 0.26499999;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 91.605224,28.164429 v 8.693459"
+       id="path1596-2-2-3"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#3b52ff;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79499999, 0.26499999;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 118.25568,42.055055 v 8.693459"
+       id="path1596-2-2-7"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#3b52ff;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.795, 0.26499999;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 137.334,28.164429 v 8.693459"
+       id="path1596-2-2-7-5"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+    <path
+       style="fill:none;stroke:#3b52ff;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.79500001, 0.26499999;stroke-dashoffset:0;stroke-opacity:1"
+       d="m 165.1756,42.055055 v 8.693459"
+       id="path1596-2-2-7-5-9"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc" />
+  </g>
+</svg>
