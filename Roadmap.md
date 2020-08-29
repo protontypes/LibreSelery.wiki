@@ -1,1 +1,1 @@
-<p align="center"><img src="../roadmap.png"></p>
+<p align="center"><img src="roadmap.png"></p>
