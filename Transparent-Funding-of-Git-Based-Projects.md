@@ -13,7 +13,7 @@
  abuse.
 
  The money spreading behavior should be simple and easy to understand
- for every initial project that starts using OpenSelery for their OS
+ for every initial project that starts using LibreSelery for their OS
  project, so that also fraud and abuse remains understandable by the
  project maintainers. They can then counter the Fraud with custom
  tweaks that they still understand but won't make the system more
@@ -23,7 +23,7 @@
  where he can use different metrics (implemented by us) to tweak the
  money distribution to their specific needs and experience.
 
- <openselery-funding-distribution-function.py>
+ <libreselery-funding-distribution-function.py>
 
 ### Technical
 

@@ -1,10 +1,10 @@
-## The OpenSelery Wiki
+## The LibreSelery Wiki
 
-Find more background information on OpenSelery:
+Find more background information on LibreSelery:
 * [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Design Rules](Design-Rules)
-* [What Could Go Wrong in OpenSelery?](Transparent-Funding-of-Git-Based-Projects)
-* [Coinbase Token API Permission for OpenSelery](Coinbase-Token-API-Permission-for-OpenSelery)
-* [Transaction History of OpenSelery](Transaction-History) 
+* [What Could Go Wrong in LibreSelery?](Transparent-Funding-of-Git-Based-Projects)
+* [Coinbase Token API Permission for LibreSelery](Coinbase-Token-API-Permission-for-LibreSelery)
+* [Transaction History of LibreSelery](Transaction-History) 
 * [Knowledge Links](Knowledge-Links)
 * [Donation](Donation)

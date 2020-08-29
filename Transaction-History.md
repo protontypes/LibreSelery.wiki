@@ -1,7 +1,7 @@
-# Transaction history created by OpenSelery
+# Transaction history created by LibreSelery
 
-![](openselery/wallet_balance_per_day.png)
-![](openselery/transactions_per_day.png)      
-![](openselery/transactions_per_month.png)     
-![](openselery/transactions_per_user.png) 
+![](libreselery/wallet_balance_per_day.png)
+![](libreselery/transactions_per_day.png)      
+![](libreselery/transactions_per_month.png)     
+![](libreselery/transactions_per_user.png) 
    
