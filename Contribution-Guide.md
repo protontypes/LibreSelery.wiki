@@ -11,10 +11,10 @@ LibreSelery welcomes all new contributors aiming to replace the intermediary of 
 Find more information in our [design rules](Design-Rules) 
 
 ## Contribution Checklist
-- [ ] Every pull request should be based on an issue.
-- [ ] Set your Email Address to _public_ and use the same email address in your git commits. 
-- [ ] Ensure that the Black linter has been executed on your source code. [Run it locally](https://black.readthedocs.io/en/stable/installation_and_usage.html#usage) or [integrate it into your IDE](https://black.readthedocs.io/en/stable/editor_integration.html).
-- [ ] Each pull request should be tested locally before.  For testing with 'Simulation = False' without a real payout, simply set 'min_payout_per_contributor' to a high value. 
+- [x] Every pull request should be based on an issue. If you found and Issue you want to fix please create it before making your pull request. 
+- [x] Set your Email Address to _public_ and use the same email address in your git commits. 
+- [x] Ensure that the Black linter has been executed on your source code. [Run it locally](https://black.readthedocs.io/en/stable/installation_and_usage.html#usage) or [integrate it into your IDE](https://black.readthedocs.io/en/stable/editor_integration.html).
+- [x] Each pull request should be tested locally before.  For testing with 'Simulation = False' without a real payout, simply set 'min_payout_per_contributor' to a high value. 
 
 
      
