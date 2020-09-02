@@ -1,7 +1,6 @@
 ## The LibreSelery Wiki
 
 Find more background information on LibreSelery:
-* [Frequently Asked Questions](Frequently-Asked-Questions)
 * [Roadmap](Roadmap)
 * [Contribution Guide](Contribution-Guide)
 * [Design Rules](Design-Rules)
