@@ -1,5 +1,5 @@
 ## What are the transaction fees?
-Since LibreSelery is just a tool. We do not charge fees since it is not a platform. Only when buying and selling cryptocurrency on Coinbase you will have [fees](https://help.coinbase.com/en/coinbase/trading-and-funding/pricing-and-fees/fees). 
+Since LibreSelery is just a tool. We do not charge fees since it is not a platform. Only buying and selling cryptocurrency on Coinbase has [fees](https://help.coinbase.com/en/coinbase/trading-and-funding/pricing-and-fees/fees). 
 
 ## Can I do microtransaction?
 Yes, you can do that but try to avoid spamming people. Every payout will result in an email. Set `send_email_notification: False` for microtransaction to users that already have an account on the email address you are using. Sending cryptocurrency between Coinbase wallets is for free. The API allows you to send a minimum of 0.000001 BTC. 
