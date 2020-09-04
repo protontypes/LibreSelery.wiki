@@ -39,6 +39,7 @@ https://fsfe.org/news/2019/news-20191125-01.en.htm
 * [enable-cryptocurrency-in-funding-yml](https://github.com/lastmjs/enable-cryptocurrency-in-funding-yml) 
 
 ### APIs and Terms-of-Service
+* [awesome-bitcoin](https://github.com/igorbarinov/awesome-bitcoin#blockchain-api-and-web-services)
 * [GitHub GraphQL API](https://github.community/t5/GitHub-API-Development-and/API-for-sponsorship/td-p/36117)
 * [GitHub Terms of Service](https://help.github.com/en/github/site-policy/github-terms-of-service#h-api-terms) 
 * [Coinbase User Agreement](https://www.coinbase.com/legal/user_agreement)
