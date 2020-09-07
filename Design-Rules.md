@@ -7,4 +7,5 @@
  * Reproducibility by portability 
  * Adaption to community needs over commercial interests
  * Reasoning over opinion
+ * Do not infantilize the user
 
