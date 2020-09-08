@@ -1,7 +1,7 @@
 > Related Resources, Software and Information around the Protontypes Community
 
 
-## Open Source Funding Article and Reviews
+## Free and Open Source Funding Article and Reviews
 * [open-source-funding](https://plausible.io/blog/open-source-funding) - How to pay your rent with your open source project
 * [Lohnabrechnung in Cybercash: 1.900 Euro netto und 0,0044 Bitcoin](https://www.derstandard.de/story/2000072953630/lohnabrechnung-in-cybercash-1900-euro-netto-und-0-0044-bitcoin)
 * [Accepting financial contributions in Bitcoin](https://github.com/opencollective/opencollective/issues/2522#issuecomment-578542538)
@@ -21,7 +21,7 @@
 * [Open Source Guide](https://opensource.guide/)(Learn how to launch and grow your open source project.)
 * [Coinbase Pricing & Fees Disclosures](https://support.coinbase.com/customer/portal/articles/2109597)
 * [4 Freedoms and OSD are outdated and no longer relevant in 2020](https://fosdem.org/2020/schedule/event/debate_fsd_osd_irrelevant/)
-
+* [New GitHub Sponsors Tool Draws Concerns from Open Source Community](https://wptavern.com/new-github-sponsors-tool-draws-concerns-from-open-source-community)
 
 ## Related Tooling
 * [flossbank](https://flossbank.com/) - Flossbank provides a free and frictionless way to give back to Open Source maintainers, especially those who don’t have time for self-promotion
