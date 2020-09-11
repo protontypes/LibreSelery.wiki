@@ -9,3 +9,4 @@ Find more background information on LibreSelery:
 * [Transaction History of LibreSelery](Transaction-History) 
 * [Knowledge Links](Knowledge-Links)
 * [Donation](Donation)
+* [Taxes](Taxes)
