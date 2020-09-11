@@ -22,6 +22,7 @@
 * [Coinbase Pricing & Fees Disclosures](https://support.coinbase.com/customer/portal/articles/2109597)
 * [4 Freedoms and OSD are outdated and no longer relevant in 2020](https://fosdem.org/2020/schedule/event/debate_fsd_osd_irrelevant/)
 * [New GitHub Sponsors Tool Draws Concerns from Open Source Community](https://wptavern.com/new-github-sponsors-tool-draws-concerns-from-open-source-community)
+* 
 
 ## Related Tooling
 * [flossbank](https://flossbank.com/) - Flossbank provides a free and frictionless way to give back to Open Source maintainers, especially those who don’t have time for self-promotion
@@ -37,6 +38,7 @@ https://fsfe.org/news/2019/news-20191125-01.en.htm
 * [saasify](https://github.com/saasify-sh/saasify) - The easiest way to create SaaS APIs on top of your OSS projects. With automated funding with Stripes.
 * [donatinator](https://gitlab.com/donatinator/donatinator) - Deploy a small, simple, secure site to enable you to accept one-off or recurring donations for your non-profit or charity.
 * [enable-cryptocurrency-in-funding-yml](https://github.com/lastmjs/enable-cryptocurrency-in-funding-yml) 
+* [Debian project has plenty of money but not enough developers](https://www.theregister.com/2020/09/10/debian_project_address/)
 
 ### APIs and Terms-of-Service
 * [awesome-bitcoin](https://github.com/igorbarinov/awesome-bitcoin#blockchain-api-and-web-services)
