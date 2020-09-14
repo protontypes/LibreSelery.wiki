@@ -26,7 +26,8 @@
 
 
 
-## Related Tooling
+## Related Projects and Tooling
+* [sourcecred](https://github.com/sourcecred/sourcecred) - a social algorithm for computing cred
 * [flossbank](https://flossbank.com/) - Flossbank provides a free and frictionless way to give back to Open Source maintainers, especially those who don’t have time for self-promotion
 * [selfstarter](https://github.com/apigy/selfstarter)
 * [donate](https://github.com/jollheef/donate) - Cryptocurrency donation daemon.
