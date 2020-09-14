@@ -22,7 +22,9 @@
 * [Coinbase Pricing & Fees Disclosures](https://support.coinbase.com/customer/portal/articles/2109597)
 * [4 Freedoms and OSD are outdated and no longer relevant in 2020](https://fosdem.org/2020/schedule/event/debate_fsd_osd_irrelevant/)
 * [New GitHub Sponsors Tool Draws Concerns from Open Source Community](https://wptavern.com/new-github-sponsors-tool-draws-concerns-from-open-source-community)
-* 
+* [Paying the piper](https://github.com/beeware/paying-the-piper) - A project for discussing ways to fund open source development.
+
+
 
 ## Related Tooling
 * [flossbank](https://flossbank.com/) - Flossbank provides a free and frictionless way to give back to Open Source maintainers, especially those who don’t have time for self-promotion
