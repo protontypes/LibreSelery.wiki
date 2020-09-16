@@ -23,7 +23,7 @@
 * [4 Freedoms and OSD are outdated and no longer relevant in 2020](https://fosdem.org/2020/schedule/event/debate_fsd_osd_irrelevant/)
 * [New GitHub Sponsors Tool Draws Concerns from Open Source Community](https://wptavern.com/new-github-sponsors-tool-draws-concerns-from-open-source-community)
 * [Paying the piper](https://github.com/beeware/paying-the-piper) - A project for discussing ways to fund open source development.
-
+* [GNU Taler](https://taler.net/en/index.html) - We provide a payment system that makes privacy-friendly online transactions fast and easy.
 
 
 ## Related Projects and Tooling
